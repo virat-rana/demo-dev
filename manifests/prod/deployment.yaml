@@ -1,0 +1,4 @@
+environment: production
+replicas: 2
+port: 3000
+message: "Deploying Polling App to PRODUCTION Cluster (prod branch)"
